@@ -1,2 +1,2 @@
 Meie veebileht tutvustab erinevaid retsepte. Annab kasutajale ideid nii soolaste kui ka magusate toitude tegemiseks.    
-Tiimiliikmed on Victoria Grau, kes tegeles rohkem avalehega, Janeli Sillaots, kes tegeles rohkem retseptide lehekülgedega ja Silver Saatväli (töös  eiosalenud).
+Tiimiliikmed on Victoria Grau, kes tegeles rohkem avalehega, Janeli Sillaots, kes tegeles rohkem retseptide lehekülgedega ja Silver Saatväli (töös ei osalenud).
